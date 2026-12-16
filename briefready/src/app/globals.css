@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Matches the solution overview PDF: black header band, white page,
+   Helvetica/Arial type, black headings, grey supporting text. */
+:root {
+  --ink: #111111;
+  --muted: #6b6b6b;
+  --rule: #e2e2e2;
+  --callout: #f2f2f2;
+  --confirmed: #15803d;
+  --unclear: #b45309;
+  --missing: #b91c1c;
+}
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: #ffffff;
+  line-height: 1.55;
+}
+.bf-band { background: #000; color: #fff; }
+.bf-title { font-size: 2.25rem; font-weight: 700; letter-spacing: -0.02em; }
+.bf-subtitle { color: var(--muted); font-size: 1.05rem; }
+.bf-h2 { font-size: 1.2rem; font-weight: 700; margin-bottom: .5rem; }
+.bf-callout { background: var(--callout); border-left: 4px solid #000; padding: .9rem 1rem; }
+.bf-card { background: #fff; border: 1px solid var(--rule); border-radius: 2px; padding: 1.25rem; }
+.bf-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.bf-table th { background: #000; color: #fff; text-align: left; padding: .5rem .75rem; font-weight: 600; }
+.bf-table td { padding: .6rem .75rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.bf-btn { border: 1px solid #000; padding: .4rem .9rem; font-size: .875rem; background: #fff; color: #000; }
+.bf-btn:hover { background: #000; color: #fff; }
+.bf-btn-solid { background: #000; color: #fff; }
+.bf-btn-solid:hover { background: #333; }
+.bf-btn:disabled { opacity: .35; cursor: not-allowed; }
+.bf-tag { font-family: Helvetica, Arial, sans-serif; font-size: .75rem; font-weight: 700; padding: .1rem .45rem; border: 1px solid currentColor; white-space: nowrap; }
+.bf-tag.CONFIRMED { color: var(--confirmed); }
+.bf-tag.UNCLEAR { color: var(--unclear); }
+.bf-tag.MISSING { color: var(--missing); }
+.bf-note { color: var(--muted); font-size: .8rem; }
+.bf-footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: .75rem; }
+mark.ev { padding: 0 2px; cursor: pointer; }
+mark.ev.CONFIRMED { background: #dcfce7; }
+mark.ev.UNCLEAR { background: #fef3c7; }
+mark.ev.sel { outline: 2px solid #000; }
